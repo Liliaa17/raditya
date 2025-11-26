@@ -1,0 +1,153 @@
+/* ---------------------------------- */
+/* 1. Pengaturan Dasar & Font */
+/* ---------------------------------- */
+body {
+    /* Menggunakan font dari Google Fonts */
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f0e5; /* Warna latar belakang krem/putih tulang */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #333;
+    line-height: 1.6;
+}
+
+.undangan-container {
+    width: 90%;
+    max-width: 500px;
+    background-color: #ffffff;
+    padding: 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    border-radius: 12px;
+    /* Tambahkan border yang elegan */
+    border: 3px solid #b8860b; /* Warna emas */
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin: 30px auto;
+    width: 80%;
+}
+
+/* ---------------------------------- */
+/* 2. Styling Bagian Judul & Nama */
+/* ---------------------------------- */
+.bagian-judul h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8em;
+    font-weight: 400;
+    color: #3e2723; /* Cokelat gelap */
+    margin-top: 5px;
+}
+
+.salam-pembuka {
+    font-size: 0.9em;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.nama-pasangan {
+    margin: 20px 0;
+}
+
+.nama-besar {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 3.5em; /* Ukuran font besar untuk nama */
+    display: block;
+    color: #8b4513; /* Cokelat tua */
+    margin: 5px 0;
+}
+
+.dan {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5em;
+    display: block;
+    color: #b8860b; /* Emas */
+    margin: 10px 0;
+}
+
+.tanggal-singkat {
+    font-size: 1.1em;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #3e2723;
+    margin-top: 20px;
+}
+
+/* ---------------------------------- */
+/* 3. Styling Detail Acara */
+/* ---------------------------------- */
+.detail-acara h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5em;
+    color: #3e2723;
+    margin-bottom: 15px;
+}
+
+.kartu-acara {
+    background-color: #fffaf0; /* Warna latar belakang detail acara */
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    border: 1px dashed #b8860b;
+}
+
+.info-waktu, .info-lokasi {
+    margin: 5px 0;
+    font-size: 1em;
+}
+
+/* ---------------------------------- */
+/* 4. Styling Tombol & Penutup */
+/* ---------------------------------- */
+.tombol-aksi {
+    display: inline-block;
+    background-color: #8b4513; /* Warna tombol cokelat tua */
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 50px; /* Bentuk kapsul */
+    font-weight: bold;
+    margin-top: 10px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.tombol-aksi:hover {
+    background-color: #a0522d;
+    transform: translateY(-2px); /* Efek saat di-hover */
+}
+
+.bagian-penutup p {
+    font-size: 0.9em;
+    margin-top: 20px;
+    color: #555;
+}
+
+.yang-berbahagia {
+    font-weight: bold;
+    margin-top: 15px !important;
+}
+
+/* ---------------------------------- */
+/* 5. Media Queries (Responsif) */
+/* ---------------------------------- */
+@media (max-width: 480px) {
+    .undangan-container {
+        padding: 20px;
+        margin: 10px;
+    }
+    
+    .nama-besar {
+        font-size: 2.8em; /* Kecilkan sedikit di layar HP */
+    }
+
+    .dan {
+        font-size: 1.2em;
+    }
+}
